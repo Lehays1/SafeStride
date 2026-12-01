@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contactos · SafeStride</title>
+    <link rel="icon" href="recursos/marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="Style.css" />
+    <script defer src="Java.js"></script>
+  </head>
+  <body id="arriba" class="contactos">
+    <a class="skip" href="#principal">Saltar al contenido</a>
+    <header>
+      <a class="brand" href="index.html">
+        <img
+          src="recursos/marca.svg"
+          width="34"
+          alt="Marca de SafeStride"
+          title="Símbolo de SafeStride"
+        />
+        SafeStride
+      </a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="mapa.html">Mapa</a></li>
+          <li><a href="contactos.html" aria-current="page">Contactos</a></li>
+          <li><a href="guia.html">Guía</a></li>
+          <li><a href="proyecto.html">Proyecto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="principal">
+      <section class="hero" aria-labelledby="titulo">
+        <div>
+          <h1 id="titulo">Tu contacto de confianza.</h1>
+          <p class="lead">
+            Guarda a quien te espera y revisa el destinatario antes de abrir un mensaje.
+          </p>
+          <a class="button" href="#herramienta">Gestionar contacto</a>
+        </div>
+        <figure>
+          <img
+            src="recursos/ruta-2.svg"
+            width="620"
+            height="360"
+            alt="Conexión entre una persona y su contacto"
+            title="Diagrama de SafeStride"
+          />
+          <figcaption>
+            Ilustración del proyecto. Logotipo de SafeStride facilitado por Yahel Lozada. Diagrama sin
+            escala.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="tools contact-tool" id="herramienta" aria-labelledby="libreta-titulo">
+        <div>
+          <h2 id="libreta-titulo">Tu contacto</h2>
+          <p>Guarda el nombre y el teléfono de la persona que recibirá tu mensaje.</p>
+          <form id="contacto">
+            <label for="nombre">Nombre del contacto</label>
+            <input id="nombre" name="nombre" maxlength="60" autocomplete="off" required />
+            <label for="telefono">Teléfono</label>
+            <input
+              id="telefono"
+              name="telefono"
+              type="tel"
+              maxlength="25"
+              placeholder="787-555-0100"
+              required
+            />
+            <button type="submit">Guardar contacto</button>
+          </form>
+          <p id="estado" role="status">El contacto se guarda en este navegador.</p>
+          <button type="button" class="text-button" id="quitar" disabled>Eliminar contacto</button>
+        </div>
+        <div class="aviso-card">
+          <h3>Prepara tu aviso</h3>
+          <label for="motivo">Qué quieres comunicar</label>
+          <select id="motivo">
+            <option value="llamada">Necesito una llamada</option>
+            <option value="camino">Voy de camino</option>
+            <option value="llegada">Ya llegué</option>
+          </select>
+          <label class="check-label" id="opcion-lugar" hidden>
+            <input type="checkbox" id="incluir-lugar" checked />
+            Incluir
+            <span id="lugar-elegido"></span>
+          </label>
+          <p id="ayuda-lugar"><a href="mapa.html#herramienta">Elegir un lugar en el mapa</a></p>
+          <button type="button" id="preparar">Revisar aviso</button>
+        </div>
+        <dialog aria-labelledby="titulo-aviso">
+          <h2 id="titulo-aviso">Revisa el aviso</h2>
+          <p id="destino"></p>
+          <label for="borrador">Mensaje editable</label>
+          <textarea id="borrador" rows="4" maxlength="600"></textarea>
+          <p>Al abrir Mensajes podrás revisar el texto y pulsar Enviar. También puedes copiarlo.</p>
+          <div class="actions">
+            <a class="button" id="sms" href="#borrador">Abrir Mensajes</a>
+            <button type="button" class="secondary" id="copiar">Copiar texto</button>
+            <button type="button" class="secondary" id="cancelar">Cancelar</button>
+          </div>
+          <p id="estado-copia" role="status"></p>
+        </dialog>
+      </section>
+      <div class="story">
+        <article>
+          <h2>Preparar una conversación</h2>
+          <p>
+            Un contacto de confianza es la persona que eliges para una comunicación concreta. Puede ser
+            quien te espera después de trabajar o alguien con quien acordaste confirmar tu llegada.
+            Conviene preguntar primero qué número usa para recibir mensajes. Tener dos conversaciones
+            abiertas con personas de nombres similares es común. Asociar el nombre con un teléfono
+            revisado evita iniciar el aviso en la conversación equivocada.
+          </p>
+          <p>
+            Para añadir el contacto escribe un nombre que puedas reconocer rápidamente. Después introduce
+            su teléfono y guarda los cambios. Puedes utilizar espacios o guiones para leer los dígitos
+            mientras los escribes. Si el formato queda incompleto, el formulario te permite corregirlo
+            antes de continuar. Al regresar a esta página desde el mismo navegador podrás recuperar los
+            datos y decidir si todavía corresponden a la persona indicada.
+          </p>
+          <p>
+            El portal conserva un contacto principal. Si hoy te recoge una persona diferente, cambia los
+            dos campos y vuelve a guardar. Revisa el nombre antes de preparar el mensaje, sobre todo si
+            estás haciendo varias demostraciones seguidas. Para una presentación de clase puedes usar un
+            nombre ficticio y un número de ejemplo, llegar hasta la pantalla de confirmación y cancelar
+            antes de abrir la mensajería.
+          </p>
+          <p>
+            El texto del aviso sirve como punto de partida para una conversación. Puedes explicar que
+            estás esperando en la entrada que acordaron o pedir que te llamen cuando tengan oportunidad.
+            El destinatario verá lo que finalmente envíes desde tu aplicación. No existe una confirmación
+            de lectura dentro del portal. Si necesitas saber si la persona recibió el mensaje,
+            compruébalo directamente con ella en el medio que eligieron.
+          </p>
+          <h3>Revisar antes de enviar</h3>
+          <p>
+            Lee en voz alta el nombre y los últimos cuatro dígitos del teléfono que guardaste. Compara
+            esos datos con la información que te dio la persona. En una demostración con compañeros, esta
+            revisión también ayuda a detectar un intercambio accidental entre dos campos. Si necesitas
+            cambiar algo, cancela el aviso, corrige el contacto y abre de nuevo la confirmación para
+            comprobar que aparecen los datos actualizados.
+          </p>
+          <h3>Cerrar la práctica</h3>
+          <p>
+            Si trabajas en una computadora compartida, elimina el registro al terminar la demostración.
+            Recarga la página y comprueba que el formulario aparece vacío. Guardar datos en un navegador
+            es práctico para volver durante el día, pero significa que otra persona que use el mismo
+            perfil podría verlos. En tu propio teléfono puedes decidir conservar el contacto para la
+            próxima ocasión en que acuerdes un encuentro.
+          </p>
+          <h3>Qué significa guardar</h3>
+          <p>
+            La confirmación que aparece al guardar se refiere al registro que acabas de completar. La
+            otra persona todavía no ha recibido una invitación ni tiene que instalar el portal. Puedes
+            cerrar el formulario y volver a abrirlo para revisar los datos antes de preparar un aviso. Si
+            compartes una captura en una presentación, sustituye tanto el nombre como el teléfono por
+            datos de ejemplo. Ocultar uno de los dos campos puede ser insuficiente si tus compañeros
+            reconocen el otro. Una vez terminadas las pruebas, decide qué información deseas conservar y
+            revisa el formulario tras recargar la página para comprobar el resultado.
+          </p>
+          <p>
+            Si elegiste el lugar desde el mapa, su nombre aparece junto al aviso. Puedes quitarlo o
+            editar el borrador antes de abrir Mensajes. En una computadora también puedes copiar el texto
+            y pegarlo en tu conversación.
+          </p>
+        </article>
+        <aside>
+          <h2>Referencias</h2>
+          <p>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+              MDN · Almacenamiento local
+            </a>
+          </p>
+          <p>
+            <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/es">
+              W3C · Introducción a la accesibilidad
+            </a>
+          </p>
+          <a href="#arriba">Volver arriba</a>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      © 1 de diciembre de 2026 · Yahel Lozada · Universidad Interamericana de Puerto Rico, Recinto de
+      Fajardo
+      <br />
+      <a href="mailto:Lefty4986@interfajardo.edu">Lefty4986@interfajardo.edu</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proyecto · SafeStride</title>
+    <link rel="icon" href="recursos/marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="Style.css" />
+    <script defer src="Java.js"></script>
+  </head>
+  <body id="arriba" class="proyecto">
+    <a class="skip" href="#principal">Saltar al contenido</a>
+    <header>
+      <a class="brand" href="index.html">
+        <img
+          src="recursos/marca.svg"
+          width="34"
+          alt="Marca de SafeStride"
+          title="Símbolo de SafeStride"
+        />
+        SafeStride
+      </a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="mapa.html">Mapa</a></li>
+          <li><a href="contactos.html">Contactos</a></li>
+          <li><a href="guia.html">Guía</a></li>
+          <li><a href="proyecto.html" aria-current="page">Proyecto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="principal">
+      <section class="hero" aria-labelledby="titulo">
+        <div>
+          <h1 id="titulo">Detrás de SafeStride.</h1>
+          <p class="lead">
+            Un proyecto de Yahel Lozada sobre cómo pasar de la computadora al celular sin perder el hilo.
+          </p>
+          <a class="button" href="#herramienta">Ver el proyecto</a>
+        </div>
+        <figure>
+          <img
+            src="recursos/ruta-4.svg"
+            width="620"
+            height="360"
+            alt="Relación entre web y aplicación móvil"
+            title="Diagrama de SafeStride"
+          />
+          <figcaption>
+            Ilustración del proyecto. Logotipo de SafeStride facilitado por Yahel Lozada. Diagrama sin
+            escala.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="tools" id="herramienta">
+        <h2>Dos experiencias conectadas</h2>
+        <table>
+          <caption>Entregables de SafeStride</caption>
+          <thead>
+            <tr>
+              <th>Curso</th>
+              <th>Producto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>COMP 2051</td>
+              <td>Portal web</td>
+            </tr>
+            <tr>
+              <td>COMP 2200</td>
+              <td>Prototipo móvil</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="2">Proyecto académico · Recinto de Fajardo</td></tr>
+          </tfoot>
+        </table>
+      </section>
+      <div class="story">
+        <article>
+          <h2>Del problema al diseño</h2>
+          <p>
+            SafeStride es un proyecto académico de Yahel Lozada para la Universidad Interamericana de
+            Puerto Rico, Recinto de Fajardo. Nace de una pregunta de diseño que aparece al preparar dos
+            versiones de un mismo servicio. Si una persona aprende a usar el mapa desde su computadora,
+            ¿qué elementos debería reconocer cuando abre la experiencia en su teléfono? El proyecto
+            explora esa pregunta con un portal y un prototipo móvil.
+          </p>
+          <p>
+            La propuesta original identifica una dificultad concreta. Cuando la versión web lleva a
+            instalar una aplicación para continuar, una persona puede perder el contexto de lo que estaba
+            haciendo. Aquí el mapa se puede abrir desde la página y los nombres de las funciones se
+            conservan al cambiar de pantalla. El prototipo permite ensayar esa continuidad durante una
+            presentación, incluso utilizando datos de ejemplo.
+          </p>
+          <p>
+            La web se dirige a residentes y visitantes que coordinan encuentros por todo Puerto Rico. Una
+            familia que se reúne en Adjuntas, una amistad que espera en Loíza y quien visita Vieques
+            pueden empezar por la misma búsqueda municipal. No hace falta construir una cuenta completa
+            para evaluar si alguien encuentra un contacto o entiende la confirmación del aviso. Esas
+            decisiones se pueden observar durante una sesión breve.
+          </p>
+          <p>
+            La selección de herramientas también forma parte del aprendizaje. HTML organiza el contenido
+            en páginas que se pueden enlazar directamente. CSS mantiene una apariencia común y ajusta la
+            distribución al ancho disponible. JavaScript responde a acciones como guardar un contacto o
+            actualizar una guía. En el prototipo de diseño, los marcos representan pantallas y sus
+            conexiones permiten ensayar el recorrido antes de implementar una versión móvil.
+          </p>
+          <h3>Decisiones visuales</h3>
+          <p>
+            El sistema utiliza un color oscuro para los títulos, fondos claros para la lectura y el azul
+            del logotipo para las acciones principales y el coral para los puntos de encuentro. Un texto
+            acompaña a cada acción importante para que la decisión no dependa solamente de distinguir
+            colores. Los componentes conservan sus nombres entre pantallas. La separación entre preparar
+            y confirmar un aviso ofrece un punto claro en el que todavía puedes revisar el destinatario.
+          </p>
+          <h3>Cómo evaluar la propuesta</h3>
+          <p>
+            Una futura sesión de usabilidad podría medir cuántas personas completan tres tareas sin
+            ayuda, cuánto tardan y dónde retroceden. Sería importante anotar las condiciones de cada
+            sesión y explicar cómo se seleccionaron los participantes. Las metas de adopción de la
+            propuesta inicial son hipótesis para una eventual implementación. Las pruebas incluidas en
+            esta entrega comprueban comportamientos del proyecto y no estiman cuántas personas lo
+            usarían.
+          </p>
+          <h3>Una decisión para la próxima versión</h3>
+          <p>
+            Una pregunta que queda abierta es dónde esperan encontrar el historial quienes utilizan el
+            portal por segunda vez. Colocarlo cerca del mapa facilita volver a un lugar reciente,
+            mientras que una persona que lo asocie con su actividad personal podría buscarlo en ajustes.
+            Una prueba breve con estudiantes permitiría registrar el primer intento de cada participante
+            y comparar ambas expectativas. Esa información ayudaría a decidir si conviene cambiar la
+            ubicación del control o explicar mejor su función. En el proyecto académico, documentar por
+            qué se eligió una solución es tan importante como mostrar la pantalla terminada durante la
+            presentación.
+          </p>
+        </article>
+        <aside>
+          <h2>Referencias</h2>
+          <p><a href="https://fajardo.inter.edu/">Universidad Interamericana · Recinto de Fajardo</a></p>
+          <p>
+            <a href="https://www.openstreetmap.org/copyright">OpenStreetMap · Cartografía y licencia</a>
+          </p>
+          <a href="#arriba">Volver arriba</a>
+        </aside>
+      </div>
+      <section class="tools" id="prototipo">
+        <h2>Prueba la aplicación móvil</h2>
+        <p>
+          Elige un municipio, revisa el aviso para Alex y vuelve al destino para cambiarlo. El recorrido
+          utiliza datos de ejemplo.
+        </p>
+        <p><a class="button" href="movil/Prototipo.html">Abrir el prototipo móvil</a></p>
+        <figure class="video-demo">
+          <video
+            controls
+            preload="metadata"
+            width="960"
+            aria-label="Demostración del recorrido móvil de SafeStride"
+          >
+            <source src="movil/Recorrido-SafeStride.mp4" type="video/mp4" />
+            <track kind="captions" src="movil/Recorrido.vtt" srclang="es" label="Español" />
+            <a href="movil/Recorrido-SafeStride.mp4">Abrir el video</a>
+          </video>
+          <figcaption>
+            Demostración del prototipo de SafeStride para COMP 2200. Diseño del proyecto de Yahel Lozada.
+          </figcaption>
+        </figure>
+        <details>
+          <summary>Leer la descripción del video</summary>
+          <div id="transcripcion">
+            <p>
+              <strong>Coordinar una salida.</strong>
+              Desde Inicio, abre el mapa para escoger dónde encontrarte con tu contacto.
+            </p>
+            <p>
+              <strong>Elegir un municipio.</strong>
+              El mapa ofrece seis destinos de ejemplo. Elige Vieques para ver el punto de encuentro.
+            </p>
+            <p>
+              <strong>Acordar el encuentro.</strong>
+              Isabel Segunda es el lugar seleccionado. Abre el aviso para revisar qué recibirá Alex.
+            </p>
+            <p>
+              <strong>Volver para corregir.</strong>
+              El borrador conserva el lugar y el destinatario. Pulsa Cancelar para regresar a Vieques.
+            </p>
+            <p>
+              <strong>Retomar el aviso.</strong>
+              Al volver al destino puedes cambiar de municipio o revisar otra vez el mismo aviso.
+            </p>
+            <p>
+              <strong>Confirmar la prueba.</strong>
+              Revisa el destinatario y el punto de encuentro. Confirma el aviso de prueba.
+            </p>
+            <p>
+              <strong>Leer el resultado.</strong>
+              La confirmación indica que terminó la prueba. Este recorrido de Figma utiliza datos de
+              ejemplo.
+            </p>
+            <p>
+              <strong>Ajustar el movimiento.</strong>
+              En Ajustes puedes elegir cómo cambian las pantallas del prototipo.
+            </p>
+            <p>
+              <strong>Mantener la preferencia.</strong>
+              Con Reducir movimiento activado, los cambios de pantalla son inmediatos. La preferencia se
+              conserva al volver a Inicio.
+            </p>
+            <p>
+              <strong>Volver al inicio.</strong>
+              Desde el panel puedes empezar otro recorrido o revisar tu contacto de confianza.
+            </p>
+          </div>
+        </details>
+      </section>
+    </main>
+    <footer>
+      © 1 de diciembre de 2026 · Yahel Lozada · Universidad Interamericana de Puerto Rico, Recinto de
+      Fajardo
+      <br />
+      <a href="mailto:Lefty4986@interfajardo.edu">Lefty4986@interfajardo.edu</a>
+    </footer>
+  </body>
+</html>

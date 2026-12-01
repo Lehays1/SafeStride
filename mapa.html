@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mapa · SafeStride</title>
+    <link rel="icon" href="recursos/marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="Style.css" />
+    <script defer src="Java.js"></script>
+  </head>
+  <body id="arriba" class="mapa">
+    <a class="skip" href="#principal">Saltar al contenido</a>
+    <header>
+      <a class="brand" href="index.html">
+        <img
+          src="recursos/marca.svg"
+          width="34"
+          alt="Marca de SafeStride"
+          title="Símbolo de SafeStride"
+        />
+        SafeStride
+      </a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="mapa.html" aria-current="page">Mapa</a></li>
+          <li><a href="contactos.html">Contactos</a></li>
+          <li><a href="guia.html">Guía</a></li>
+          <li><a href="proyecto.html">Proyecto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="principal">
+      <section class="hero" aria-labelledby="titulo">
+        <div>
+          <h1 id="titulo">Explora el mapa.</h1>
+          <p class="lead">
+            Busca un lugar de Puerto Rico, revisa tu posición o recupera un destino reciente.
+          </p>
+          <a class="button" href="#herramienta">Abrir mapa</a>
+        </div>
+        <figure>
+          <img
+            src="recursos/ruta-1.svg"
+            width="620"
+            height="360"
+            alt="Esquema entre origen y destino"
+            title="Diagrama de SafeStride"
+          />
+          <figcaption>
+            Ilustración del proyecto. Logotipo de SafeStride facilitado por Yahel Lozada. Diagrama sin
+            escala.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="tools" id="herramienta">
+        <h2>Mapa de Puerto Rico</h2>
+        <p class="map-intro">
+          Busca un municipio o toca su zona. Con el botón SOS puedes llevar el lugar elegido al borrador
+          de tu aviso.
+        </p>
+        <iframe
+          allow="geolocation"
+          src="mapa-lib/explorar.html"
+          title="Explorador cartográfico de Puerto Rico"
+        ></iframe>
+      </section>
+      <div class="story">
+        <article>
+          <h2>Cómo interpretar el mapa</h2>
+          <p>
+            El mapa comienza con una vista general de Puerto Rico. Es una escala útil para reconocer
+            municipios, pero demasiado amplia para distinguir una entrada o una intersección. Busca
+            Utuado para acercarte al municipio. Una marca señala el lugar seleccionado y su nombre
+            aparece junto a ella. Desde ahí puedes mover el mapa y cambiar el acercamiento para
+            inspeccionar el área que te interesa.
+          </p>
+          <p>
+            La búsqueda incluye los 78 municipios de Puerto Rico, además de lugares conocidos como El
+            Yunque y Playa Flamenco. Acepta nombres con o sin acentos y muestra opciones cuando varias
+            entradas coinciden. Prueba escribir «San Juan» y después una parte del nombre. El primer caso
+            selecciona un lugar concreto y el segundo puede pedirte que escojas. Cuando una consulta
+            queda fuera del catálogo, la página conserva tu posición anterior y ofrece ejemplos para que
+            puedas corregirla.
+          </p>
+          <p>
+            Tu posición y el lugar buscado representan cosas diferentes. Pulsar Ubicación solicita
+            permiso al navegador para consultar la posición del dispositivo. El círculo alrededor del
+            punto representa el margen de precisión informado por el equipo. Buscar un municipio, en
+            cambio, funciona aunque decidas mantener tu posición privada. El permiso corresponde al
+            navegador donde abriste el mapa y puedes revisarlo desde sus ajustes.
+          </p>
+          <p>
+            Para preparar un encuentro, explora primero el área general y después identifica con la otra
+            persona un lugar reconocible. Una marca en el centro de un municipio no identifica por sí
+            sola la puerta de un edificio. Si las calles tardan en aparecer, conserva el nombre del
+            destino y vuelve a revisar la conexión. La cartografía se descarga a medida que cambias de
+            zona o de escala.
+          </p>
+          <h3>Leer la escala</h3>
+          <p>
+            Prueba el mismo lugar con dos acercamientos diferentes. En uno podrás comparar su posición
+            con otros municipios y en el otro reconocer detalles de las calles. Si mueves la vista lejos
+            del punto inicial, usa el control Ver Puerto Rico para recuperar una referencia conocida.
+            Este regreso evita dedicar varios movimientos a deshacer el recorrido y facilita comenzar una
+            segunda búsqueda desde el mismo punto de partida.
+          </p>
+          <h3>Recuperar un destino</h3>
+          <p>
+            Abre Historial después de buscar dos lugares diferentes. El nombre más reciente aparece
+            primero para que puedas regresar a él con un solo movimiento. Repetir una búsqueda no debería
+            llenar la lista con copias del mismo destino. Puedes borrar el historial al terminar la
+            práctica. Esa acción cambia la lista guardada en el navegador y te permite mostrar cómo se ve
+            la primera visita de otra persona.
+          </p>
+          <h3>Leer la información que falta</h3>
+          <p>
+            Una posición aproximada puede ser suficiente para ubicar un municipio y demasiado imprecisa
+            para indicar una acera. Revisa la precisión que devuelve el equipo antes de describir dónde
+            estás. También puedes usar el mapa exclusivamente para conversar sobre un destino conocido.
+            Si dos personas observan mapas con escalas diferentes, pueden estar mirando el mismo lugar
+            aunque vean distintas etiquetas. Mencionar el municipio y una referencia que ambas conozcan
+            reduce esa ambigüedad. En el contexto del proyecto, un resultado de búsqueda permite evaluar
+            la interfaz aunque te encuentres en el extremo opuesto de Puerto Rico. Por eso el recorrido
+            de clase se puede repetir desde cualquier computadora.
+          </p>
+        </article>
+        <aside>
+          <h2>Referencias</h2>
+          <p>
+            <a href="https://github.com/plotly/datasets/blob/master/geojson-counties-fips.json">
+              Límites municipales · Datos geográficos
+            </a>
+          </p>
+          <p>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/Geolocation_API">
+              MDN · Geolocalización en el navegador
+            </a>
+          </p>
+          <p>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/Window/localStorage">
+              MDN · Almacenamiento local
+            </a>
+          </p>
+          <a href="#arriba">Volver arriba</a>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      © 1 de diciembre de 2026 · Yahel Lozada · Universidad Interamericana de Puerto Rico, Recinto de
+      Fajardo
+      <br />
+      <a href="mailto:Lefty4986@interfajardo.edu">Lefty4986@interfajardo.edu</a>
+    </footer>
+  </body>
+</html>

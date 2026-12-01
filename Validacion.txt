@@ -1,0 +1,28 @@
+SafeStride · Validación de COMP 2051
+1 de diciembre de 2026
+
+Las cinco páginas se analizaron desde el código y se abrieron en Chromium. Se revisaron apertura y cierre de etiquetas, anidación, títulos, atributos de imágenes, nombres accesibles, referencias, enlaces, anclas y archivos locales.
+El recuento toma únicamente los párrafos del artículo principal de cada página.
+
+contactos.html · 530 palabras · 8 párrafos · 2 referencias.
+guia.html · 510 palabras · 8 párrafos · 2 referencias.
+index.html · 537 palabras · 7 párrafos · 3 referencias.
+mapa.html · 508 palabras · 7 párrafos · 3 referencias.
+proyecto.html · 505 palabras · 7 párrafos · 2 referencias.
+
+El explorador del mapa y el prototipo navegable también pasaron la comprobación de rutas locales y marcado. Los cinco archivos JavaScript del proyecto pasaron la comprobación de sintaxis.
+El servicio de lenguaje CSS de Visual Studio Code devolvió cero errores y cero advertencias en Style.css, mapa-lib/mapa.css y movil/prototipo.css.
+
+Recorridos probados
+
+Cinco páginas a 320, 390, 768 y 1366 px. Encabezados, imágenes, menú activo y ancho de pantalla correctos.
+Mapa sin mosaicos externos. Se cargaron 78 zonas. Pasaron la búsqueda sin tildes, coincidencias múltiples, búsqueda vacía de resultados, historial, borrado, ajustes persistentes y regreso a la isla.
+Geolocalización simulada con permiso y precisión de 24 m. El aviso desde Las Piedras conservó el lugar y el contacto. Se validaron edición, exclusión del lugar, contenido del enlace SMS, copia o selección manual, cancelación y borrado.
+Con permiso de ubicación denegado, el mapa mostró el aviso correspondiente y permitió reintentar.
+Los 78 nombres del catálogo seleccionaron un municipio. Con el almacenamiento bloqueado, contacto y búsqueda continuaron en memoria durante la visita.
+Prototipo móvil a tres tamaños. El recorrido Vieques → revisión → cancelar → confirmar funcionó. Cancelar desde Contactos volvió a Contactos. Reducir movimiento conservó su estado.
+Video H.264 reproducible y enlace desde el mapa también operativo al abrir los archivos directamente por doble clic.
+Cero excepciones JavaScript y cero respuestas HTTP de error en los recursos locales de los recorridos.
+
+Alcance de la prueba
+La validación fue local. La geolocalización se probó con coordenadas de muestra. Se comprobó el borrador SMS hasta el punto de abrir la aplicación de mensajes. Los enlaces de referencia se revisaron como direcciones externas.
